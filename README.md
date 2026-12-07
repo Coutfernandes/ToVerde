@@ -2,7 +2,7 @@
 🌿 ToVerde - Sistema de Monitoramento Ambiental
 O ToVerde é uma plataforma full-stack desenvolvida para facilitar a denúncia e o monitoramento de crimes ambientais. O objetivo central é conectar cidadãos e autoridades para combater atividades como desmatamento, queimadas e poluição, promovendo uma fiscalização mais ágil e participativa.
 
-🚀 Funcionalidades
+ Funcionalidades
 Autenticação Completa: Sistema seguro de cadastro, login, logout e recuperação de senha via e-mail.
 
 Denúncias Dinâmicas: Submissão de ocorrências com suporte para anexos (fotos/vídeos) e opção de envio anônimo.
@@ -13,7 +13,7 @@ Perfil do Usuário: Área exclusiva para o usuário logado acompanhar o históri
 
 Design Responsivo: Interface moderna construída com Bootstrap, garantindo navegabilidade em computadores e dispositivos móveis.
 
-🛠️ Tecnologias Utilizadas
+ Tecnologias Utilizadas
 O projeto utiliza o padrão de arquitetura MTV (Model-Template-View) do Django:
 
 Linguagem: Python
